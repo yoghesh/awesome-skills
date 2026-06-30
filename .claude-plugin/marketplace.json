@@ -207,6 +207,30 @@
       ],
       "category": "data-extraction",
       "version": "1.0.0"
+    },
+    {
+      "name": "apify-news-media-monitoring",
+      "source": "./skills/apify-news-media-monitoring",
+      "skills": "./",
+      "description": "Monitor earned media, track press mentions, and measure share of voice across news outlets using Apify Actors. Five workflows: coverage monitoring (brand/topic mentions in Google News and RSS), PR launch tracking (which outlets picked up an announcement and when), share-of-voice benchmarking (brand vs competitors in news volume), journalist mapping (who writes about your beat), and crisis detection (volume spikes or negative keyword alerts). Use when the user says track our press mentions, monitor brand in news, which outlets covered our launch, PR pickup report, news coverage for investor relations, share of voice in media, find journalists who write about X, or earned media report.",
+      "keywords": [
+        "news",
+        "media-monitoring",
+        "earned-media",
+        "pr-tracking",
+        "press-mentions",
+        "share-of-voice",
+        "journalist-mapping",
+        "crisis-detection",
+        "google-news",
+        "rss",
+        "investor-relations",
+        "comms",
+        "brand-reputation",
+        "media-intelligence"
+      ],
+      "category": "data-extraction",
+      "version": "1.0.0"
     }
   ]
 }
