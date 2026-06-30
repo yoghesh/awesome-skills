@@ -207,6 +207,28 @@
       ],
       "category": "data-extraction",
       "version": "1.0.0"
+    },
+    {
+      "name": "apify-web-change-monitor",
+      "source": "./skills/apify-web-change-monitor",
+      "skills": "./",
+      "description": "Monitor web pages for changes on a recurring schedule and alert when content differs — competitor pricing updates, regulatory page edits, restock events, product feature changes, and job posting additions. The only continuous monitoring skill in this collection. Two modes: text-diff (hash raw content, triggers on any change) and structured-field (extract specific values like price or availability via AI each run, then compare JSON). Snapshots stored in a named Apify Key-Value Store between runs. Schedules via cron or launchd. Use when the user says monitor this page for changes, alert when competitor pricing changes, watch this regulatory page, notify me when this product is back in stock, or set up a web change alert.",
+      "keywords": [
+        "web-monitoring",
+        "change-detection",
+        "price-monitoring",
+        "competitor-tracking",
+        "regulatory-monitoring",
+        "restock-alert",
+        "page-diff",
+        "content-change",
+        "scheduling",
+        "continuous-monitoring",
+        "wayback-machine",
+        "website-crawler"
+      ],
+      "category": "data-extraction",
+      "version": "1.0.0"
     }
   ]
 }
